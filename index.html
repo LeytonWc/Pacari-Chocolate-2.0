@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Pacari Chocolate</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <style>
+    body{
+      margin:0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(135deg, #fff1e6, #f9d9b6);
+      color:#3b1f0f;
+    }
+
+    header{
+      background: #5a2e0c;
+      color: white;
+      padding: 15px 20px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+
+    .top-bar{
+      max-width: 1100px;
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .logo{
+      font-size: 22px;
+      font-weight: bold;
+    }
+
+    nav{
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    nav a{
+      background: white;
+      color: #5a2e0c;
+      padding: 10px 18px;
+      border-radius: 12px;
+      font-weight: bold;
+      text-decoration: none;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+      transition: 0.3s;
+    }
+
+    nav a:hover{
+      background: #ffe0c2;
+      transform: scale(1.08);
+    }
+
+    nav a.active{
+      background: #c77b2a;
+      color: white;
+    }
+
+    .hero{
+      max-width: 1100px;
+      margin: auto;
+      padding: 30px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .hero-text{
+      flex: 1;
+      min-width: 260px;
+      background: white;
+      padding: 25px;
+      border-radius: 16px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    }
+
+    .hero-text h1{
+      color: #6f3b15;
+      margin-top: 0;
+    }
+
+    .hero-text p{
+      line-height: 1.6;
+    }
+
+    .btn{
+      display: inline-block;
+      margin-top: 12px;
+      background: #c77b2a;
+      color: white;
+      padding: 12px 20px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: bold;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    .btn:hover{
+      background: #a85f1c;
+    }
+
+    .hero-img{
+      flex: 1;
+      min-width: 260px;
+      text-align: center;
+    }
+
+    .hero-img img{
+      max-width: 100%;
+      border-radius: 16px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+
+    .section{
+      max-width: 1100px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    .cards{
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 15px;
+    }
+
+    .card{
+      background: white;
+      padding: 15px;
+      border-radius: 14px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    .card img{
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 12px;
+    }
+
+    footer{
+      background: #5a2e0c;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="top-bar">
+    <div class="logo">🍫 Pacari Chocolate</div>
+    <nav>
+      <a href="index.html" class="active">Inicio</a>
+      <a href="C:\Users\LEO\Documents\pacari_chocolate\pages\productos.html">Productos</a>
+      <a href="C:\Users\LEO\Documents\pacari_chocolate\pages\servicios.html">Servicios</a>
+      <a href="C:\Users\LEO\Documents\pacari_chocolate\pages\nosotros.html">Nosotros</a>
+      <a href="file:///C:/Users/LEO/Documents/pacari_chocolate/pages/contactos.html">Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-text">
+    <h1>Chocolate artesanal ecuatoriano</h1>
+    <p>
+      Pacari Chocolate es un emprendimiento dedicado a la elaboración de chocolates
+      artesanales con cacao 100% natural. Buscamos ofrecer productos de alta calidad
+      y apoyar a los productores locales.
+    </p>
+    <a href="#" class="btn">Ver productos</a>
+  </div>
+
+  <div class="hero-img">
+    <img src="img/chocolate.jpg" alt="Chocolate Pacari">
+  </div>
+</section>
+
+<section class="section">
+  <h2 style="color:#6f3b15;text-align:center">Nuestros productos</h2>
+
+  <div class="cards">
+    <div class="card">
+      <img src="C:\Users\LEO\Documents\pacari_chocolate\img\chocolatenegro.jpg" alt="Chocolate negro">
+      <h3>Chocolate 70%</h3>
+    </div>
+
+    <div class="card">
+      <img src="C:\Users\LEO\Documents\pacari_chocolate\img\chocolatealmendra.jfif" alt="Chocolate con almendras">
+      <h3>Chocolate con almendras</h3>
+    </div>
+
+    <div class="card">
+      <img src="C:\Users\LEO\Documents\pacari_chocolate\img\chocolatefrutosrojos.jfif" alt="Chocolate frutos rojos">
+      <h3>Chocolate frutos rojos</h3>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <h2 style="color:#6f3b15;text-align:center">Sobre nosotros</h2>
+  <p style="text-align:center">
+    Somos un emprendimiento escolar que transforma cacao ecuatoriano de alta calidad
+    en deliciosos chocolates artesanales, cuidando la naturaleza y apoyando a los productores.
+  </p>
+</section>
+
+<footer>
+  <p>© 2025 Pacari Chocolate - Emprendimiento Escolar</p>
+</footer>
+
+</body>
+</html

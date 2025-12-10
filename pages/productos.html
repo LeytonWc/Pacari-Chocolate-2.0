@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Productos | Pacari Chocolate</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <style>
+    body{
+      margin:0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(135deg, #fff1e6, #f9d9b6);
+      color:#3b1f0f;
+    }
+
+    header{
+      background: #5a2e0c;
+      color: white;
+      padding: 15px 20px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+
+    .top-bar{
+      max-width: 1100px;
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .logo{
+      font-size: 22px;
+      font-weight: bold;
+    }
+
+    nav{
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    nav a{
+      background: white;
+      color: #5a2e0c;
+      padding: 10px 18px;
+      border-radius: 12px;
+      font-weight: bold;
+      text-decoration: none;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+      transition: 0.3s;
+    }
+
+    nav a:hover{
+      background: #ffe0c2;
+      transform: scale(1.08);
+    }
+
+    nav a.active{
+      background: #c77b2a;
+      color: white;
+    }
+
+    .banner{
+      text-align:center;
+      padding: 40px 20px 20px;
+      max-width: 900px;
+      margin:auto;
+    }
+
+    .banner h1{
+      color:#6f3b15;
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+
+    .banner p{
+      font-size: 16px;
+      color: #5a2e0c;
+    }
+
+    .products-section{
+      max-width: 1100px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    .products-grid{
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 18px;
+    }
+
+    .product-card{
+      background: white;
+      border-radius: 16px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+      overflow: hidden;
+      transition: transform .2s ease;
+      text-align: center;
+    }
+
+    .product-card:hover{
+      transform: translateY(-8px);
+    }
+
+    .product-card img{
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .product-card h3{
+      color:#6f3b15;
+      margin: 12px 0 5px;
+    }
+
+    .product-card p{
+      font-size: 14px;
+      padding: 0 10px;
+    }
+
+    .price{
+      font-weight:bold;
+      margin: 10px 0;
+      color:#c77b2a;
+      font-size: 18px;
+    }
+
+    .btn{
+      display:inline-block;
+      background:#c77b2a;
+      color: white;
+      padding:10px 18px;
+      border-radius: 10px;
+      margin-bottom: 15px;
+      text-decoration:none;
+      font-weight:bold;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      transition: .2s;
+    }
+
+    .btn:hover{
+      background:#a85f1c;
+      transform: scale(1.05);
+    }
+
+    footer{
+      background: #5a2e0c;
+      color: white;
+      text-align:center;
+      padding:15px;
+      margin-top:30px;
+    }
+
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="top-bar">
+    <div class="logo">🍫 Pacari Chocolate</div>
+    <nav>
+      <a href="C:\Users\LEO\Documents\pacari_chocolate\index.html">Inicio</a>
+      <a href="productos.html" class="active">Productos</a>
+      <a href="servicios.html">Servicios</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="file:///C:/Users/LEO/Documents/pacari_chocolate/pages/contactos.html">Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<div class="banner">
+  <h1>Nuestros Productos</h1>
+  <p>Disfruta nuestra selección de chocolates artesanales premium</p>
+</div>
+
+<section class="products-section">
+  <div class="products-grid">
+
+    <div class="product-card">
+      <img src="C:\Users\LEO\Documents\pacari_chocolate\img\chocolatenegro.jpg"Chocolate 70%">
+      <h3>Chocolate 70% Cacao</h3>
+      <p>Chocolate oscuro con cacao fino de aroma ecuatoriano.</p>
+      <div class="price">$3.00</div>
+      <a href="#" class="btn">Comprar</a>
+    </div>
+
+    <div class="product-card">
+      <img src="C:\Users\LEO\Documents\pacari_chocolate\img\chocolatealmendra.jfif" alt="Chocolate con almendras">
+      <h3>Chocolate con Almendras</h3>
+      <p>Chocolate cremoso con trozos de almendra natural.</p>
+      <div class="price">$3.50</div>
+      <a href="#" class="btn">Comprar</a>
+    </div>
+
+    <div class="product-card">
+      <img src="C:\Users\LEO\Documents\pacari_chocolate\img\chocolatefrutosrojos.jfif" alt="Chocolate frutos rojos">
+      <h3>Chocolate con Frutos Rojos</h3>
+      <p>Mezcla perfecta de cacao con notas ácidas y frutales.</p>
+      <div class="price">$3.75</div>
+      <a href="#" class="btn">Comprar</a>
+    </div>
+
+    <div class="product-card">
+      <img src="C:\Users\LEO\Documents\pacari_chocolate\img\chocolateblanco.jfif" alt="Chocolate blanco">
+      <h3>Chocolate Blanco</h3>
+      <p>Suave y dulce, perfecto para regalar.</p>
+      <div class="price">$3.00</div>
+      <a href="#" class="btn">Comprar</a>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 Pacari Chocolate - Productos</p>
+</footer>
+
+</body>
+</html>
